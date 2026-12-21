@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="./assets/metaprotec-rother-white-sinfondo.png" alt="Captura de pantalla" width="600" />
+  <img src="./metaprotec-rother-white-sinfondo.png" alt="Captura de pantalla" width="600" />
 </p>
 
 ### 🛡️ Ciberseguridad en acción
