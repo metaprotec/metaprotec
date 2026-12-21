@@ -1,90 +1,92 @@
 <div align="center">
 
 <p align="center">
-  <img src="./metaprotec-rother-white-sinfondo.png" alt="Captura de pantalla" width="600" />
+  <img src="./metaprotec-rother-white-sinfondo.png" alt="Metaprotec Logo" width="600" />
 </p>
 
-### 🛡️ Ciberseguridad en acción
+### 🛡️ Cybersecurity in Action
 
-**Protegemos los sistemas, la información y la actividad de tu organización.**
+**We protect your organization's systems, information, and operations.**
 
-[![Web](https://img.shields.io/badge/WEB-metaprotec.com-0B1220?style=for-the-badge&logo=googlechrome&logoColor=white)](https://metaprotec.com/)
-[![Email](https://img.shields.io/badge/CONTACTO-info%40metaprotec.com-176B91?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@metaprotec.com)
+[![Website](https://img.shields.io/badge/WEBSITE-metaprotec.com-0B1220?style=for-the-badge&logo=googlechrome&logoColor=white)](https://metaprotec.com/)
+[![Email](https://img.shields.io/badge/CONTACT-info%40metaprotec.com-176B91?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@metaprotec.com)
 [![GitHub](https://img.shields.io/badge/GITHUB-%40metaprotec-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/metaprotec)
 
-**PREVENCIÓN · DETECCIÓN · RESPUESTA**
+**PREVENTION · DETECTION · RESPONSE**
 
 </div>
 
 ---
 
-## 👋 Quiénes somos
+## 👋 About Us
 
-En **Metaprotec** ayudamos a empresas y organizaciones a proteger sus activos digitales, su información y la continuidad de sus operaciones frente a los riesgos del entorno tecnológico.
+At **Metaprotec**, we help businesses and organizations protect their digital assets, information, and business continuity against the risks of today's technological landscape.
 
-Combinamos **experiencia, cercanía, adaptabilidad y compromiso** para ofrecer servicios y soluciones ajustados a las necesidades de cada organización. Nuestro enfoque integra **prevención, detección y respuesta** para transformar la ciberseguridad en una capacidad operativa real.
+We combine **expertise, a personalized approach, adaptability, and commitment** to deliver services and solutions tailored to each organization's needs. Our approach integrates **prevention, detection, and response** to turn cybersecurity into a real operational capability.
 
-> **Nuestra misión:** mejorar la seguridad de nuestros clientes y protegerlos frente a ciberincidentes que puedan poner en riesgo su actividad.
+> **Our mission:** To strengthen our clients' security and protect them against cyber incidents that could jeopardize their operations.
 
-## 🔐 Qué hacemos
+## 🔐 What We Do
 
-| Área | Cómo ayudamos |
+| Area | How We Help |
 | :--- | :--- |
-| **Auditoría y pentesting** | Evaluamos la seguridad de sistemas e infraestructuras e identificamos oportunidades de mejora. |
-| **Gestión de vulnerabilidades** | Detectamos, analizamos y priorizamos debilidades técnicas para reducir la exposición al riesgo. |
-| **CISO virtual** | Acompañamos a las organizaciones en la estrategia y gestión de su ciberseguridad. |
-| **Cumplimiento y ENS** | Asesoramos en la mejora de controles y requisitos de seguridad, incluido el Esquema Nacional de Seguridad. |
-| **Formación y concienciación** | Fortalecemos la cultura de seguridad y la capacidad de reconocer amenazas. |
-| **Ciberinteligencia** | Convertimos la información del entorno digital en conocimiento útil para anticipar y gestionar riesgos. |
+| **Security Auditing & Penetration Testing** | We assess the security of systems and infrastructures, identifying vulnerabilities and opportunities for improvement. |
+| **Vulnerability Management** | We detect, analyze, and prioritize technical weaknesses to reduce exposure to cyber risks. |
+| **Virtual CISO (vCISO)** | We support organizations in developing and managing their cybersecurity strategies. |
+| **Compliance & ENS** | We provide guidance on improving security controls and meeting regulatory requirements, including Spain's National Security Framework (ENS). |
+| **Security Awareness & Training** | We strengthen cybersecurity culture and improve the ability to recognize and respond to threats. |
+| **Cyber Threat Intelligence** | We transform information from the digital landscape into actionable intelligence to anticipate and manage risks. |
 
-## 📡 MetaSOC · Centro de Operaciones de Seguridad
+## 📡 MetaSOC · Security Operations Center
 
-**De la alerta a la acción.**
+**From Alert to Action.**
 
-A través de **MetaSOC**, monitorizamos los sistemas de nuestros clientes para **detectar, analizar y responder** ante posibles amenazas, priorizando las alertas relevantes y facilitando decisiones eficaces.
+Through **MetaSOC**, we monitor our clients' systems to **detect, analyze, and respond** to potential threats, prioritizing relevant alerts and enabling effective decision-making.
 
-- Monitorización continua de la seguridad.
-- Detección, investigación y respuesta ante incidentes.
-- Priorización de alertas y riesgos.
-- Visibilidad y apoyo especializado para la protección operativa.
+- Continuous security monitoring.
+- Threat detection, investigation, and incident response.
+- Alert and risk prioritization.
+- Enhanced visibility and specialized support for operational security.
 
-## 🧠 Inteligencia y soluciones
+## 🧠 Intelligence & Solutions
 
-La seguridad no consiste solo en reaccionar. También implica **comprender el entorno, anticipar amenazas y preparar una respuesta adecuada**.
+Cybersecurity is not just about reacting. It also requires **understanding the threat landscape, anticipating threats, and preparing an effective response**.
 
-Trabajamos en ámbitos como la **vigilancia digital**, las **ciberinvestigaciones** y el análisis de riesgos relacionados con la **geopolítica y la ciberseguridad**. Asimismo, integramos soluciones tecnológicas orientadas a la protección de sistemas, la continuidad de negocio y las comunicaciones en escenarios críticos.
+We operate in areas such as **digital surveillance**, **cyber investigations**, and risk analysis related to **geopolitics and cybersecurity**.
 
-## 🎯 Nuestro enfoque
+We also integrate technological solutions designed to protect systems, ensure business continuity, and support communications in critical environments.
+
+## 🎯 Our Approach
 
 <div align="center">
 
-| 🛡️ PREVENCIÓN | 👁️ DETECCIÓN | ⚡ RESPUESTA |
+| 🛡️ PREVENTION | 👁️ DETECTION | ⚡ RESPONSE |
 | :---: | :---: | :---: |
-| Reducir la exposición al riesgo | Identificar amenazas relevantes | Actuar para limitar su impacto |
+| Reduce exposure to risks | Identify relevant threats | Take action to minimize their impact |
 
 </div>
 
-## 🤝 Nuestra presencia en GitHub
+## 🤝 Our Presence on GitHub
 
-Este espacio está destinado a compartir **proyectos, herramientas, recursos técnicos y desarrollos** que Metaprotec decida publicar para la comunidad tecnológica.
+This space is dedicated to sharing **projects, tools, technical resources, and software developments** that Metaprotec chooses to make available to the technology community.
 
-> Algunos de nuestros proyectos y soluciones son de carácter privado o están sujetos a compromisos de confidencialidad. La disponibilidad de código abierto dependerá de cada proyecto.
+> Some of our projects and solutions are private or subject to confidentiality agreements. Open-source availability will depend on each individual project.
 
-## 📬 Contacto
+## 📬 Contact
 
-¿Quieres mejorar la seguridad de tu organización o explorar una colaboración tecnológica?
+Looking to strengthen your organization's cybersecurity or explore a technological partnership?
 
-- 🌐 **Web:** [metaprotec.com](https://metaprotec.com/)
+- 🌐 **Website:** [metaprotec.com](https://metaprotec.com/)
 - ✉️ **Email:** [info@metaprotec.com](mailto:info@metaprotec.com)
 - 💻 **GitHub:** [github.com/metaprotec](https://github.com/metaprotec)
-- 📍 **Ubicación:** Dos Hermanas, Sevilla, España
+- 📍 **Location:** Dos Hermanas, Seville, Spain
 
 <div align="center">
 
 ---
 
-**METAPROTEC · Ciberseguridad en acción**
+**METAPROTEC · Cybersecurity in Action**
 
-*Protegemos lo que hace funcionar tu organización.*
+*Protecting what keeps your organization running.*
 
 </div>
